@@ -1,0 +1,81 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Sacramento', cursive;
+    background: linear-gradient(135deg, #ff69b4 0%, #ff1493 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#container {
+    text-align: center;
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+    max-width: 500px;
+}
+
+#image-container {
+    margin-bottom: 30px;
+    height: 250px;
+    background: #f0f0f0;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#text-container {
+    margin: 20px 0;
+}
+
+#question {
+    font-size: 32px;
+    color: #ff1493;
+    margin-bottom: 30px;
+    font-weight: bold;
+}
+
+#options {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+button {
+    padding: 12px 30px;
+    font-size: 18px;
+    font-family: 'Sacramento', cursive;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: bold;
+}
+
+#yes-button {
+    background-color: #ff1493;
+    color: white;
+}
+
+#yes-button:hover {
+    background-color: #ff69b4;
+    transform: scale(1.1);
+}
+
+#no-button {
+    background-color: #cccccc;
+    color: #333;
+}
+
+#no-button:hover {
+    background-color: #aaaaaa;
+}
